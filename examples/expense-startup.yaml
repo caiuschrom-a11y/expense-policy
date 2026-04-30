@@ -1,0 +1,21 @@
+company_name: Pipely Inc.
+state_of_incorporation: Delaware
+headcount: 18
+geographic_footprint: US-only, fully remote
+fiscal_year_end: December 31
+
+# Expense limits
+meal_limit_per_day_usd: 75
+meal_limit_per_event_usd: 200
+hotel_limit_per_night_usd: 250
+hotel_limit_high_cost_cities_usd: 400  # NYC, SF, etc.
+flight_class: "economy domestic, economy or premium economy international"
+ride_share: "permitted; uber/lyft business profiles required"
+
+# Approval flow
+approver_level_1_threshold_usd: 1000
+approver_level_2_threshold_usd: 10000
+
+reimbursement_window_days: 30
+receipt_required_above_usd: 25
+receipt_software: Brex / Ramp / Expensify
